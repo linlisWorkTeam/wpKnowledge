@@ -55,6 +55,12 @@
 
 - [调研决策简报](../设计/调研决策简报.md)
 
+## Agent 发展方向专题
+
+本专题记录围绕 Agent 未来形态、Agent OS、Agent Runtime 与跨 Runtime 协作的系统讨论。文章尽量保留原始讨论脉络，并区分公开事实、工程推论与研究假设。
+
+- [Agent's Future：Agent的发展方向](Agent's%20Future：Agent的发展方向.md)：从 Copilot 到 Agent OS，涵盖产业趋势、七平面参考架构、Memory、Durable Execution、主流 Runtime 对比，以及 Codex → Claude Code 的 Session Handoff。
+
 ## 准入与置信度
 
 - 顶会论文、官方实现和可复现代码优先。
